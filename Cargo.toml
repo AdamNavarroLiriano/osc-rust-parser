@@ -1,7 +1,13 @@
 [package]
-name = "rust-init"
+name = "osc_parser"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "quick_xml_serde"
+
 [dependencies]
+chrono = {version ="0.4.41", features=["serde"]}
+quick-xml = {version = "0.37.5", features = ["serialize", "overlapped-lists"] }
+serde  = { version = "1.0", features = ["derive"] }
 xml = "0.8.20"
