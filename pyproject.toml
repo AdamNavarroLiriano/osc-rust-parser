@@ -5,19 +5,36 @@ build-backend = "maturin"
 [project]
 name = "osc-parser"
 version = "0.1.0"
-description = "A fast OSC (OpenStreetMap Change) file parser written in Rust"
+description = "A fast OSC (OpenStreetMap Change) file parser written in Rust with Python bindings"
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
-    {name = "Adam Navarro"},
+    {name = "Adam Navarro", email = "adam@example.com"},
 ]
+keywords = ["osm", "openstreetmap", "osc", "xml", "parser", "rust"]
 classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Rust",
-    "Programming Language :: Python :: Implementation :: CPython",
-    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Topic :: Text Processing :: Markup :: XML",
 ]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yourusername/osc-parser"
+Repository = "https://github.com/yourusername/osc-parser"
+Documentation = "https://github.com/yourusername/osc-parser#readme"
+Issues = "https://github.com/yourusername/osc-parser/issues"
 
 [tool.maturin]
 features = ["pyo3/extension-module"]

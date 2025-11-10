@@ -2,10 +2,22 @@
 name = "osc_parser"
 version = "0.1.0"
 edition = "2021"
+description = "Fast OSC (OpenStreetMap Change) file parser written in Rust"
+license = "MIT"
+repository = "https://github.com/yourusername/osc-parser"
+homepage = "https://github.com/yourusername/osc-parser"
+documentation = "https://docs.rs/osc-parser"
+keywords = ["osm", "openstreetmap", "osc", "xml", "parser"]
+categories = ["parsing", "command-line-utilities"]
+readme = "README.md"
 
 [lib]
 name = "osc_parser"
 crate-type = ["cdylib"]
+
+[[bin]]
+name = "osc-parser"
+path = "src/bin/quick_xml_reader.rs"
 
 [dependencies]
 pyo3 = { version = "0.22", features = ["extension-module"] }
